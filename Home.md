@@ -26,4 +26,4 @@ Important links:
 * [Installation](https://github.com/OpenSC/engine_pkcs11/blob/master/README.md) overview
 * Important [changes](https://github.com/OpenSC/engine_pkcs11/blob/master/NEWS)
 
-Please file bug reports by creating [GitHub issues](https://github.com/OpenSC/engine_pkcs11/issues)
+Please file bug reports by creating [GitHub issues](https://github.com/OpenSC/engine_pkcs11/issues).
