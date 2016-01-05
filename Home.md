@@ -22,7 +22,7 @@ Supported algorithms:
 * ECDSA (when used with OpenSSL 1.0.2 and above)
 
 Important links:
-* [Download](https://github.com/OpenSC/engine_pkcs11/releases) the latest stable release of engine_pkcs11
+* [Download](https://github.com/OpenSC/engine_pkcs11/releases) the latest stable release of _engine_pkcs11_
 * [Installation](https://github.com/OpenSC/engine_pkcs11/blob/master/README.md) overview
 * Important [changes](https://github.com/OpenSC/engine_pkcs11/blob/master/NEWS)
 
