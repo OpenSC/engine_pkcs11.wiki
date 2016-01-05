@@ -1,6 +1,6 @@
 # OpenSSL engine for PKCS#11 modules
 
-_engine_pkcs11_ is an implementation of the [OpenSSL](https://www.openssl.org/) [engine interface](https://www.openssl.org/docs/crypto/engine.html).  It is meant to interface with the OpenSSL library with PKCS#11 hardware drivers, such as OpenSC.
+_engine_pkcs11_ is an implementation of the [OpenSSL](https://www.openssl.org/) [engine interface](https://www.openssl.org/docs/crypto/engine.html).  It is meant to interface the OpenSSL library with PKCS#11 hardware drivers, such as [OpenSC](https://github.com/OpenSC/OpenSC/wiki).
 
 _engine_pkcs11_ is written by an international team.
 It is a free software licensed under a two-clause BSD license:
