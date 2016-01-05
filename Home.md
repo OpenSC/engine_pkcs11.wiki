@@ -2,6 +2,13 @@
 
 _engine_pkcs11_ is an implementation of the [OpenSSL](https://www.openssl.org/) [engine interface](https://www.openssl.org/docs/crypto/engine.html).  It is meant to interface the OpenSSL library with PKCS#11 hardware drivers, such as [OpenSC](https://github.com/OpenSC/OpenSC/wiki).
 
+engine_pkcs11 uses the [libp11](https://github.com/OpenSC/engine_pkcs11) library to interface with PKCS#11.
+
+### Supported algorithms
+* RSA with PKCS#1 padding (CKM_RSA_PKCS)
+* ECDSA (when used with OpenSSL 1.0.2 and above)
+
+### License
 _engine_pkcs11_ is written by an international team.
 It is a free software licensed under a two-clause BSD license:
 ```
@@ -15,15 +22,11 @@ are met:
    documentation and/or other materials provided with the distribution.
 ```
 
-engine_pkcs11 uses the [libp11](https://github.com/OpenSC/engine_pkcs11) library to interface with PKCS#11.
-
-Supported algorithms:
-* RSA with PKCS#1 padding (CKM_RSA_PKCS)
-* ECDSA (when used with OpenSSL 1.0.2 and above)
-
-Important links:
-* [Download](https://github.com/OpenSC/engine_pkcs11/releases) the latest stable release of _engine_pkcs11_
+### Important Links
+* [Download](https://github.com/OpenSC/engine_pkcs11/releases) the _engine_pkcs11_ releases
 * [Installation](https://github.com/OpenSC/engine_pkcs11/blob/master/README.md) overview
 * Important [changes](https://github.com/OpenSC/engine_pkcs11/blob/master/NEWS)
+* [Mailing lists](http://sourceforge.net/p/opensc/mailman/)
 
+### Reporting Bugs
 Please file bug reports by creating [GitHub issues](https://github.com/OpenSC/engine_pkcs11/issues).
