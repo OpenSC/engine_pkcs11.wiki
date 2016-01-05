@@ -2,7 +2,7 @@
 
 _engine_pkcs11_ is an implementation of the [OpenSSL](https://www.openssl.org/) [engine interface](https://www.openssl.org/docs/crypto/engine.html).  It is meant to interface the OpenSSL library with PKCS#11 hardware drivers, such as [OpenSC](https://github.com/OpenSC/OpenSC/wiki).
 
-engine_pkcs11 uses the [libp11](https://github.com/OpenSC/engine_pkcs11) library to interface with PKCS#11.
+_engine_pkcs11_ uses the [libp11](https://github.com/OpenSC/engine_pkcs11) library to interface with PKCS#11.
 
 ### Supported algorithms
 * RSA with PKCS#1 padding (CKM_RSA_PKCS)
